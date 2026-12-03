@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    border: 0;
+    padding: 0;
+    font-family: 'Times New Roman';
+}
+
+#contianer{
+    position: relative;
+    background-color: limegreen;
+    background-color: black;
+    color: limegreen;
+    font-size: 1.8rem;
+    text-align: center;
+    overflow: hidden;
+    padding: 10px 0;
+    width :100%
+}
+#container p{
+    line-height:1.2em;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+    width:100%;
+    padding:0px 10px;
+}
+#jokes-container{
+    height:200px;
+    text-align: center;
+    padding-top: 20px;
+}
+#loadjokesbtn{
+    background-color: transparent;
+    border:2px solid limegreen;
+    color:limegreen;
+    font-size: 1.5rem;
+    display: block;
+    margin: 35px auto;
+    text-transform: uppercase;
+    padding: 10px;
+    cursor:pointer;
+
+}
+#chucknorisimg{
+    width: auto;
+    bottom: 0;
+    left: 0;
+    right:0;
+}
