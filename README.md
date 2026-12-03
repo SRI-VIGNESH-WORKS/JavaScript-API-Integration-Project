@@ -70,18 +70,6 @@ Chuck-Norris-Jokes/
 
 **Note:** An active internet connection is required to fetch jokes from the API.
 
-## What I Learned
-
-Through this project, I gained practical experience with:
-
-- Understanding how APIs work and how to fetch external data.
-- Using the JavaScript `fetch()` method.
-- Working with asynchronous JavaScript using `async/await`.
-- Handling JSON responses from APIs.
-- Using `try/catch` for error handling.
-- Selecting and updating HTML elements using DOM manipulation.
-- Handling button click events using `addEventListener()`.
-- Connecting HTML, CSS, and JavaScript files to build an interactive web application.
 
 ## Future Improvements
 
